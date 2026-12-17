@@ -1,3 +1,7 @@
+# Futoshiki solver: each cell's domain is a bitmask of candidate values.
+# Propagation removes singleton values from row/column peers, places hidden
+# singles, and tightens inequality bounds between still-unset cells.
+# Search branches on the most constrained cell (fewest remaining values).
 import os, sys
 sys.setrecursionlimit(10000)
 
